@@ -32,6 +32,9 @@ function createTask(task){
     taskEdit.onclick = function(){
         let taskInput = document.getElementById("taskInput")
         taskInput.value = span.textContent
+        let index = tasks.indexOf(task)
+        tasks.splice(index,1)
+        localStorage.setItem("tasks",JSON.stringify(tasks));
         taskList.removeChild(li)
         taskCount()
     }
