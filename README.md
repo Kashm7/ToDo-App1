@@ -20,7 +20,6 @@ A simple To-Do List application built using:
 - JavaScript (Vanilla)
 
 ## Future Improvements
-- 💾 Save tasks using Local Storage
 - 🌙 Dark / Light mode
 - 🔍 Search tasks
 - 📅 Due dates
